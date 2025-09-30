@@ -69,14 +69,14 @@ The script will:
 
 ```bash
 # Test with the API endpoint from deployment output
-./test-api.sh https://your-api-gateway-url/dev/fleet-events
+./test-api.sh https://axyim9d9na.execute-api.us-east-1.amazonaws.com/dev/fleet-events
 ```
 
 ## 📡 API Usage
 
 ### Send Vehicle Event
 
-**Endpoint**: `POST /fleet-events`
+**Endpoint**: `POST https://axyim9d9na.execute-api.us-east-1.amazonaws.com/dev/fleet-events`
 
 **Normal Position Event**:
 ```json
